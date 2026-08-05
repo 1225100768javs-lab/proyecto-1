@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+
+
+<AnchorPane
+    xmlns="http://javafx.com/javafx/26"
+    xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="mx.utng.controller.UsuarioController"
+    prefWidth="1100.0"
+    prefHeight="750.0">    
+
+        <Label layoutX="374.0" layoutY="14.0" style="-fx-font-size:32;" text="Gestión de Usuarios" />
+
+        <!-- ID -->
+        <Label layoutX="20" layoutY="90" text="Id" />
+        <TextField fx:id="txtId" editable="false" layoutX="90" layoutY="85" prefWidth="180" />
+
+        <!-- Nombre -->
+        <Label layoutX="20" layoutY="135" text="Nombre" />
+        <TextField fx:id="txtNombre" layoutX="90" layoutY="130" prefWidth="180" />
+
+        <!-- Apellidos -->
+        <Label layoutX="20" layoutY="180" text="Apellidos" />
+        <TextField fx:id="txtApellidos" layoutX="90" layoutY="175" prefWidth="180" />
+
+        <!-- Dirección -->
+        <Label layoutX="20" layoutY="225" text="Dirección" />
+        <TextField fx:id="txtDireccion" layoutX="90" layoutY="220" prefHeight="26.0" prefWidth="549.0" />
+
+        <!-- Teléfono -->
+        <Label layoutX="310" layoutY="90" text="Teléfono" />
+        <TextField fx:id="txtTelefono" layoutX="390" layoutY="85" prefHeight="26.0" prefWidth="250.0" />
+
+        <!-- Correo -->
+        <Label layoutX="310" layoutY="135" text="Correo" />
+        <TextField fx:id="txtCorreo" layoutX="390" layoutY="130" prefWidth="250" />
+
+        <!-- Password -->
+        <Label layoutX="310" layoutY="180" text="Password" />
+        <PasswordField fx:id="txtPassword" layoutX="390" layoutY="175" prefHeight="26.0" prefWidth="250.0" />
+
+        <!-- Botones -->
+        <Button fx:id="btnNuevo" layoutX="20" layoutY="290" text="Nuevo" />
+
+        <Button fx:id="btnGuardar" layoutX="100" layoutY="290" text="Guardar" />
+
+        <Button fx:id="btnActualizar" layoutX="190" layoutY="290" text="Actualizar" />
+
+        <Button fx:id="btnEliminar" layoutX="300" layoutY="290" text="Eliminar" />
+
+        <!-- Buscar -->
+        <Label layoutX="20" layoutY="345" text="Buscar" />
+
+        <TextField fx:id="txtBuscar" layoutX="80" layoutY="340" prefWidth="180" />
+
+        <Button layoutX="280" layoutY="340" text="Buscar" />
+
+        <!-- Tabla -->
+        <TableView fx:id="tblUsuarios" layoutX="20" layoutY="390" prefHeight="330" prefWidth="1050">
+
+            <columns>
+
+                <TableColumn fx:id="colId" prefWidth="60" text="Id" />
+
+                <TableColumn fx:id="colNombre" prefWidth="170" text="Nombre" />
+
+                <TableColumn fx:id="colApellidos" prefWidth="180" text="Apellidos" />
+
+                <TableColumn fx:id="colTelefono" prefWidth="120" text="Teléfono" />
+
+                <TableColumn fx:id="colCorreo" prefWidth="220" text="Correo" />
+
+                      <TableColumn fx:id="colDireccion" prefWidth="300" text="Dirección" />
+
+            </columns>
+
+        </TableView>
+
+    
+
+</AnchorPane>

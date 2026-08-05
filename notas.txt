@@ -1,0 +1,3 @@
+git init 
+git status 
+git add . // agrega todo el proyecto excepto lo incluido en .gitignore
